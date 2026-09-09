@@ -1,0 +1,1 @@
+Built by Lexifina's smcaselaw scripts: fetch.py reads the whole Pronunce list on collegiogarante.sm (one search over all years) and the text layer of each linked PDF (or of each PDF inside a linked ZIP); build.py writes one file and one commit per decision in decision-date order and leaves out protected matters.

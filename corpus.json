@@ -1,0 +1,11 @@
+{
+  "path": "san-marino/national/caselaw",
+  "name": "San Marino: case law",
+  "language": "it",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "sm/national/caselaw",
+  "coverage": "161 decisions of the Collegio Garante della Costituzionalità delle Norme, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
